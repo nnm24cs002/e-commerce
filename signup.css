@@ -1,0 +1,157 @@
+body {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  background-image: url("bags.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; /* keeps background centered */
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 1px;
+  color: white;
+  padding: 20px;
+}
+
+/* Form */
+.forme {
+  padding: 40px;
+  margin: 100px auto;
+  width: 350px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  color: white;
+  border-radius: 30px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 25px;
+  border: 2px solid black;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Submit button */
+.btn {
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  background-color: rgb(39, 105, 180);
+  transition: background 0.3s ease;
+  width: 95%;
+}
+.btn:hover {
+  background-color: rgb(241, 14, 6);
+}
+
+/* Top navigation buttons */
+.signin, .signup {
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  background-color: rgb(39, 105, 180);
+  margin: 5px;
+  transition: background 0.3s ease;
+}
+.signin a, .signup a {
+  color: white;
+  text-decoration: none;
+}
+.signin:hover, .signup:hover {
+  background-color: rgb(241, 14, 6);
+}
+
+/* Footer */
+.footer {
+  background: transparent;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
+
+/* Top-right buttons */
+.change {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .forme {
+    width: 80%;
+    padding: 30px;
+    margin: 60px auto;
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+    padding: 10px;
+  }
+
+  .btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .signin, .signup {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .forme {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  input[type="email"] {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .change {
+    position: static; /* stack above form instead of floating */
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .signin, .signup {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+}

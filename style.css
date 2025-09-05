@@ -1,0 +1,191 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-image: url("bags.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; /* ensures the image stays centered */
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 15px 40px;  
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;  
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+/* Auth buttons */
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.signin, .signup {
+  border: none;
+  color: white;
+  padding: 8px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 25px;
+  background-color: rgba(39, 105, 180, 0.7);
+  transition: background-color 0.3s ease;
+}
+
+.signin a, .signup a {
+  color: white;
+  text-decoration: none;
+}
+
+.signin:hover, .signup:hover {
+  background-color: rgba(241, 14, 6, 0.8);
+}
+
+/* Hero section */
+.great {
+  animation: fadeIn 6s ease-in-out;
+  text-align: center;
+  color: white;
+  margin-top: 160px; 
+}
+
+.main {
+  text-align: center;
+  margin-top: 30px;
+  padding: 0 20px;
+}
+
+.main h1 {
+  font-weight: bold;
+  font-size: 60px;
+  margin: 20px 0;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+.main p {
+  font-size: 18px;
+  max-width: 700px;
+  line-height: 1.6;
+  margin: 0 auto 30px auto;
+}
+
+/* Explore button */
+.explore {
+  display: inline-block;
+  border: none;
+  color: rgb(12, 2, 65);
+  padding: 12px 28px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  background-color: white;
+  transition: background 0.3s ease;
+}
+
+.explore a {
+  color: rgb(12, 2, 65);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.explore:hover {
+  background-color: #f0f0f0;
+}
+
+/* Footer */
+.footer {
+  background: transparent;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto; 
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+  .main h1 {
+    font-size: 45px;
+  }
+  .nav-links {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+  .nav-links {
+    justify-content: center;
+    gap: 20px;
+  }
+  .auth-buttons {
+    justify-content: center;
+  }
+  .main h1 {
+    font-size: 38px;
+  }
+  .main p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main h1 {
+    font-size: 28px;
+  }
+  .main p {
+    font-size: 14px;
+  }
+  .explore {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .auth-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
